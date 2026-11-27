@@ -33,8 +33,8 @@ const Experience = () => {
     {
       role: 'Full Stack AI Engineer',
       company: 'Techmanion',
-      location: 'Lahore, Punjab, Pakistan',
-      startDate: '2026-07-01',
+      location: 'Lahore, Pakistan',
+      startDate: '2024-07-01',
       isPresent: true,
       achievements: [
         'Develop scalable full-stack applications using TypeScript, Node.js, Express.js, React, Next.js, and MongoDB for US-based clients.',
@@ -46,9 +46,9 @@ const Experience = () => {
     {
       role: 'Full Stack AI Engineer',
       company: 'Devanics',
-      location: 'Remote',
-      startDate: '2024-07-01',
-      endDate: '2026-06-30',
+      location: 'Lahore, Pakistan',
+      startDate: '2021-07-01',
+      endDate: '2024-06-30',
       achievements: [
         'Built and maintained 5 full-stack applications and modules using TypeScript, Node.js, Express.js, React, Next.js, and MongoDB (NoSQL).',
         'Designed and implemented RESTful APIs, backend services, authentication systems, and reusable frontend components.',
@@ -60,34 +60,36 @@ const Experience = () => {
     {
       role: 'Web Developer',
       company: 'SincSol',
-      location: 'Lahore, Punjab, Pakistan',
-      startDate: '2023-09-01',
-      endDate: '2023-11-30',
+      location: 'Lahore, Pakistan',
+      startDate: '2019-09-01',
+      endDate: '2021-11-30',
       achievements: [
-        'Developed 2+ web solutions using C#, Razor Pages, JavaScript, and PostgreSQL.',
-        'Collaborated with 3+ team members on UI enhancements using REACT, HTML and CSS.'
+        'Developed 2+ web applications using C#, ASP.NET Core Razor Pages, JavaScript, and PostgreSQL.',
+        'Integrated backend functionality and database logic across 5 application modules.',
+        'Partnered with a 3-person development team to improve responsive user interfaces using React, HTML5, and CSS.',
       ],
     },
     {
       role: 'Teaching Assistant',
-      company: 'University of Engineering and Technology Lahore',
-      location: 'Lahore, Punjab, Pakistan',
-      startDate: '2023-09-01',
-      endDate: '2024-05-31',
+      company: 'University of Engineering and Technology, Lahore',
+      location: 'Lahore, Pakistan',
+      startDate: '2019-09-01',
+      endDate: '2020-05-31',
       achievements: [
-        'Mentored 30+ students in Programming Fundamentals and OOP courses; led 15+ lab sessions.',
-        'Supported lab sessions in C#, C++, Python and SQL.'
+        'Mentored 30+ students and led 15+ laboratory sessions in Programming Fundamentals and Object-Oriented Programming.',
+        'Guided 30+ students through debugging, assignments, and technical problem-solving using C#, C++, Python, and SQL.',
       ],
     },
     {
       role: 'Web Development Intern',
       company: 'Ustadam',
-      location: 'Lahore, Punjab, Pakistan',
-      startDate: '2023-06-01',
-      endDate: '2023-08-31',
+      location: 'Lahore, Pakistan',
+      startDate: '2019-06-01',
+      endDate: '2019-08-31',
       achievements: [
-        'Created dynamic pages with ASP.Net Core Razor Pages and back-end integration via MS SQL for 2+ modules.',
-        'Built 2 desktop utilities using Windows Forms (C#).'
+        'Created 15 dynamic web pages and backend functionality using ASP.NET Core Razor Pages and Microsoft SQL Server.',
+        'Delivered functionality across 2+ application modules.',
+        'Built 2 desktop utilities using C# and Windows Forms.',
       ],
     },
   ];
