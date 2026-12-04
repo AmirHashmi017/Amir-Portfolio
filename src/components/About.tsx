@@ -32,7 +32,7 @@ const About = () => {
     const targets = {
       experience: 6,
       projects: 15,
-      companies: 3,
+      companies: 4,
       certifications: 10,
     };
     const duration = 2000;
@@ -92,19 +92,14 @@ const About = () => {
           <div className="animate-slide-in-right">
             <h3 className="text-2xl font-bold mb-4 text-primary">Professional Overview</h3>
             <p className="text-muted-foreground mb-4 leading-relaxed">
-              I am Amir Hashmi, a Full-Stack AI Engineer with over 6 years of experience, currently working 
-              at Techmanion. 
+              I am Amir Hashmi, a Full-Stack AI Engineer with 6+ years of software engineering experience, currently working at Techmanion. I specialize in scalable full-stack applications, generative AI, agentic systems, and intelligent workflow automation.
             </p>
             <p className="text-muted-foreground mb-4 leading-relaxed">
-  Full Stack AI Engineer specializing in Generative and Agentic AI, Python, Machine Learning, 
-  Deep Learning, and NLP. Experienced in building autonomous AI systems, RAG pipelines, 
-  multi-agent workflows, and AI-powered web applications.
-</p>
-<p className="text-muted-foreground leading-relaxed">
-  Hands-on experience with MERN stack, Next.js, React, ASP.Net Core, OOP, DSA, C#, 
-  JavaScript, and SQL/NoSQL databases. Proven track record in professional, freelance, 
-  internship, and academic projects, seeking opportunities to advance AI/ML solutions at scale.
-</p>
+              I design and deploy LLM-powered applications, RAG pipelines, autonomous AI agents, and multi-agent systems with LangChain, LangGraph, MCP, and n8n. My day-to-day stack is TypeScript, the MERN stack, Python, FastAPI, and REST APIs.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              I also bring DevOps experience across AWS, Google Cloud, Docker, and CI/CD. I take products from backend architecture through enterprise integrations, including QuickBooks, Stripe, Gusto, HubSpot, Salesforce, and Monday.com.
+            </p>
           </div>
         </div>
 

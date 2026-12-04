@@ -1,16 +1,9 @@
 import {
   Plane,
   ShieldCheck,
-  Film,
   Brain,
   Server,
-  BarChart3,
   Zap,
-  Database,
-  Map,
-  Globe,
-  MoonStar,
-  Monitor,
   HardHat,
   TrendingUp,
   UserCheck,
@@ -23,9 +16,9 @@ import { Badge } from '@/components/ui/badge';
 const Projects = () => {
   const projects = [
     {
-      title: 'LedgerIQ – AI-Powered Financial Insights & Forecasting Platform',
+      title: 'LedgerIQ – AI-Powered Financial Insights Platform',
       category: 'Professional Project, Techmanion',
-      description: 'Full Stack AI Engineer on a financial guidance platform that onboards businesses through a guided questionnaire, ingests uploaded P&L files, and connects to QuickBooks, Stripe, Gusto, and Deel to pull live financial records. Built AI-driven reporting backend APIs (MERN) powering dashboards with net income, revenue, and expense insights, plus AI-generated forecasting and P&L scorecard reports.',
+      description: 'Businesses keep financial data in QuickBooks, Stripe, Gusto, and Deel. LedgerIQ brings revenue, expenses, and net income into one view with AI reports and forecasts. I built the APIs, integrations, and forecasting workflows used by 200 businesses.',
       icon: LineChart,
       tags: ['MERN Stack', 'QuickBooks', 'Stripe', 'AI Forecasting'],
       color: 'from-primary to-primary/60',
@@ -33,7 +26,7 @@ const Projects = () => {
     {
       title: 'Schesti – Construction Management Platform',
       category: 'Professional Project, Devanics',
-      description: 'Contributed to full-stack development of a construction management platform, delivering backend services with TypeScript and frontend interfaces with React and Next.js.',
+      description: 'Contractors were running jobs across scattered tools. Schesti keeps a construction project in one place. I built the TypeScript services and responsive React and Next.js screens, then shipped each core module from API design through to production.',
       icon: HardHat,
       tags: ['TypeScript', 'React', 'Next.js', 'Full-Stack'],
       color: 'from-primary to-primary/60',
@@ -41,23 +34,23 @@ const Projects = () => {
     {
       title: 'Vorame – Traders Community Platform',
       category: 'Professional Project, Devanics',
-      description: 'Architected backend logic using TypeScript and Express.js, and crafted dynamic frontend components using React for a traders community application.',
+      description: 'Vorame is where traders connect, share trade ideas, and follow the market discussion in one place. I architected the TypeScript and Express.js backend, built dynamic React screens, and tuned the APIs to cut the average response time by 30 percent.',
       icon: TrendingUp,
       tags: ['TypeScript', 'Express.js', 'React', 'REST APIs'],
       color: 'from-primary to-primary/60',
     },
     {
-      title: 'AI-Powered HR Hiring Automation',
-      category: 'Professional Project, Devanics',
-      description: 'Launched an AI-driven hiring automation system that generates job postings, shortlists CVs, and sends candidate status updates. Orchestrated the end-to-end recruitment workflow using LangGraph and LangChain.',
+      title: 'AI-Powered Hiring Automation',
+      category: 'Professional Project, Turing',
+      description: 'Recruiters were writing posts, reading CVs, and updating candidates by hand. It publishes a role, ranks applicants with AI, and keeps them updated. I built the Python and FastAPI backend with LangGraph, cutting manual screening time by 70 percent.',
       icon: UserCheck,
       tags: ['LangGraph', 'LangChain', 'LLMs', 'AI Automation'],
       color: 'from-primary to-primary/60',
     },
     {
-      title: 'Volvox - AI Research Assistant',
+      title: 'Volvox – Generative & Agentic AI System',
       category: 'Generative & Agentic AI',
-      description: 'AI-based research platform for document management, RAG-powered chatbots, and context-aware insights. Users can attach documents, summarize content, and interact with persistent AI chat sessions.',
+      description: 'Volvox is a RAG system where multiple agents plan, retrieve, and act together, with memory and human approval. I designed the LangGraph architecture, vector retrieval, and MCP tools, and traced every run in LangSmith to improve its output quality.',
       icon: Brain,
       tags: ['LangChain', 'FAISS', 'RAG', 'Next.js', 'FastAPI', 'Gemini 2.5', 'PWA'],
       color: 'from-primary to-primary/60',
@@ -67,17 +60,17 @@ const Projects = () => {
     {
       title: 'MCP Server & Agentic Workflows',
       category: 'Generative & Agentic AI',
-      description: 'Multi-system AI platform automating research, intelligence analysis, and business proposals using agentic workflows. Integrates Volvox, Smart Research Answering, Innoscope, and Kickstart via MCP Server and LangGraph.',
+      description: 'This platform automates research, analysis, and business proposals through agentic workflows. I connected Volvox, Smart Research Answering, Innoscope, and Kickstart through an MCP server and LangGraph so agents still can work across those systems.',
       icon: Server,
       tags: ['Agentic AI', 'LangGraph', 'LangSmith', 'MCP Server', 'RAG', 'Python', 'FastAPI', 'Next.js'],
       color: 'from-primary to-primary/60',
-      liveUrl: " https://research-mcp-frontend-suit-alpha.vercel.app",
+      liveUrl: 'https://research-mcp-frontend-suit-alpha.vercel.app',
       githubUrl: "https://github.com/AmirHashmi017/MCP-Server-And-LangGraph-Agent"
     },
     {
-      title: 'AI Automation Workflows',
+      title: 'AI Automation Systems – n8n Workflows',
       category: 'AI Automation',
-      description: 'Designed and implemented 9 real-world AI automation workflows using n8n, integrating LLMs, vector databases, OCR, web scraping, voice AI, and Google Workspace tools for production-scale intelligent automation.',
+      description: 'This suite of 10 or more automations covers search, OCR, voice agents, scraping, plus workspace bots. I designed each n8n workflow end to end with LLMs, vector databases, and third-party APIs, saving teams around 15 hours of manual work each week.',
       icon: Zap,
       tags: ['AI Automation', 'n8n', 'LLMs', 'Web Scraping', 'Voice AI', 'Slack Bot', 'Google Workspace'],
       color: 'from-primary to-primary/60',
@@ -86,7 +79,7 @@ const Projects = () => {
     {
       title: 'Airline Tickets Dropshipping Website',
       category: 'Website',
-      description: 'A Dropshipping website for airline tickets—where I utilized the MERN Stack and integrated Duffel APIs for booking, along with Stripe for payment processing.',
+      description: 'This dropshipping site lets customers search and book airline tickets online. I built it on the MERN stack, connected Duffel APIs for live flight booking, and added Stripe so each payment runs in the same checkout flow from the search to a ticket.',
       icon: Plane,
       tags: ['MERN', 'REST APIs', 'SQL', 'Third Party APIs', 'Postman', 'Git'],
       color: 'from-primary to-primary/60',
@@ -94,78 +87,13 @@ const Projects = () => {
 
     },
     {
-      title: 'Network Security Website Classification ',
+      title: 'Network Security Website Classification',
       category: 'Machine Learning Project',
-      description: 'Developed an End-to-End Machine Learning system to predict whether a website is malicious or safe, implementing the complete ML lifecycle along with MLOps practices.',
+      description: 'This machine learning system predicts whether a website is malicious or safe. I built the full pipeline, from exploratory analysis and feature engineering through model training, then applied MLOps so the classifier can run reliably in production.',
       icon: ShieldCheck,
       tags: ['Machine Learning', 'FAST APIs', 'scikit-learn', 'EDA', 'Feature Engineering', 'AWS'],
       color: 'from-primary to-primary/60',
       githubUrl: "https://github.com/AmirHashmi017/Network-Security-Machine-Learning-Project"
-    },
-    {
-      title: 'Movie Review Analysis Deep Learning Model ',
-      category: 'Deep Learning & NLP Project',
-      description: 'Built a Deep Learning model for sentiment analysis on movie reviews using RNN/LSTM architectures. Achieved high accuracy in classifying positive and negative sentiments.',
-      icon: Film,
-      tags: ['Deep Learning', 'TensorFlow', 'RNN', 'EDA', 'Feature Engineering', 'Streamlit'],
-      color: 'from-primary to-primary/60',
-      githubUrl: "https://github.com/AmirHashmi017/Movie-Review-Analysis-using-RNN",
-
-    },
-    {
-      title: 'Shopping Trends Visualization ',
-      category: 'Website',
-      description: 'A  Data Visualization Dashboard provides interactive insights into customer behavior.',
-      icon: BarChart3,
-      tags: ['Python', 'Flask', 'Data Visualization', 'Pandas'],
-      color: 'from-primary to-primary/60',
-      githubUrl: "https://github.com/AmirHashmi017/Retail-Sales-and-Customer-Behavior-Analysis-Model-Training"
-    },
-    {
-      title: 'Custom DBMS',
-      category: 'Website',
-      description: 'A DBMS built from scratch using C++ (backend) and React (frontend) with B+ Tree indexing.',
-      icon: Database,
-      tags: ['C++', 'React', 'DSA', 'Database'],
-      color: 'from-primary to-primary/60',
-      githubUrl: "https://github.com/AmirHashmi017/DBMS-From-Scratch"
-    },
-    {
-      title: 'Campus Navigator',
-      category: 'Mobile and Web App',
-      description: 'Website for Campus Navigation and mobile tracking within UET Lahore using MERN Stack.',
-      icon: Map,
-      tags: ['MERN', 'DSA', 'Potman', 'Git'],
-      color: 'from-secondary to-secondary/60',
-      githubUrl: "https://github.com/AmirHashmi017/DSA-Final-Project",
-
-    },
-    {
-      title: 'Skylines Web',
-      category: 'Website',
-      description: 'Website for Airline Management developed using C#, ASP.NET, OOP and Razor Pages.',
-      icon: Globe,
-      tags: ['C#', 'ASP.NET', 'OOP', 'Razor Pages'],
-      color: 'from-primary to-secondary',
-      githubUrl: "https://github.com/AmirHashmi017/Semester-Projects/tree/main/ASP.NET%20Project/Skylines%20Website"
-    },
-    {
-      title: 'Quran Tunes',
-      category: 'Website',
-      description: 'Quran Recitation Website developed using Javascript, APIs, CSS and HTML.',
-      icon: MoonStar,
-      tags: ['Javascript', 'APIs', 'CSS', 'HTML'],
-      color: 'from-secondary to-primary',
-      githubUrl: "https://github.com/AmirHashmi017/Web-Development/tree/main/Quran%20Tunes"
-    },
-    {
-      title: 'Hospital Management System',
-      category: 'Desktop App',
-      description: 'Project for Hospital Management developed using C#, ASP.NET, OOP and Windows Form.',
-      icon: Monitor,
-      tags: ['C#', 'ASP.NET', 'OOP', 'Windows Forms'],
-      color: 'from-primary/80 to-primary/40',
-      githubUrl: "https://github.com/AmirHashmi017/DataBase-Lab-Project"
     },
   ];
 
@@ -180,26 +108,26 @@ const Projects = () => {
 
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="group bg-card border-border hover:border-primary transition-all duration-300 card-hover overflow-hidden"
+              className="group flex h-full flex-col bg-card border-border hover:border-primary transition-all duration-300 card-hover overflow-hidden"
             >
               <CardHeader>
                 <div className={`w-16 h-16 rounded-lg bg-gradient-to-br ${project.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                   <project.icon className="h-8 w-8 text-background" />
                 </div>
-                <CardTitle className="group-hover:text-primary transition-colors duration-300">
+                <CardTitle className="min-h-[4.5rem] leading-snug group-hover:text-primary transition-colors duration-300">
                   {project.title}
                 </CardTitle>
                 <CardDescription className="text-sm font-semibold text-primary">
                   {project.category}
                 </CardDescription>
               </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">{project.description}</p>
-                <div className="flex flex-wrap gap-2">
+              <CardContent className="flex flex-1 flex-col">
+                <p className="text-muted-foreground min-h-[7.5rem]">{project.description}</p>
+                <div className="mt-4 flex min-h-[4.5rem] flex-wrap content-start gap-2">
                   {project.tags.map((tag, tagIndex) => (
                     <Badge key={tagIndex} variant="outline" className="text-xs">
                       {tag}
@@ -208,7 +136,7 @@ const Projects = () => {
                 </div>
               </CardContent>
               {(project.liveUrl || project.githubUrl) && (
-                <CardFooter className="gap-2">
+                <CardFooter className="mt-auto gap-2">
                   {project.liveUrl ? (
                     <div className="flex w-full gap-2">
                       <Button asChild className="flex-1">

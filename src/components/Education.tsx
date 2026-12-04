@@ -3,22 +3,14 @@ import { GraduationCap } from 'lucide-react';
 const Education = () => {
   const education = [
     {
-      degree: 'Bachelor of Science in Computer Science (BSCS)',
-      institution: 'University of Engineering and Technology - UET Lahore',
-      grade: 'CGPA: 3.83',
-      description: 'Focused on software engineering, data structures and algorithms, object-oriented programming, databases, and artificial intelligence. Gained hands-on experience with the MERN stack, machine learning, and data-driven applications.',
+      degree: 'Bachelor of Science in Computer Science',
+      institution: 'University of Engineering and Technology, Lahore',
+      description: 'Relevant coursework in AI and machine learning, data structures and algorithms, object-oriented programming, and database systems.',
     },
     {
-      degree: 'Intermediate in Computer Science (ICS)',
-      institution: 'Punjab Group of Colleges - PGC',
-      grade: 'Grade: A',
-      description: 'Studied core subjects including computer science, mathematics, and physics, building a strong foundation for programming and analytical thinking.',
-    },
-    {
-      degree: 'Matric in Computer Science',
-      institution: 'Punjab School',
-      grade: 'Grade: A+',
-      description: 'Completed foundational studies in science and mathematics, building essential academic and analytical skills.',
+      degree: 'Intermediate in Computer Sciences (ICS)',
+      institution: 'Punjab Group of Colleges, Lahore',
+      description: 'Studied computer science alongside mathematics and physics, building a foundation for programming and analytical thinking.',
     },
   ];
 
@@ -46,12 +38,7 @@ const Education = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-2xl font-bold mb-2">{edu.degree}</h3>
-                  <p className="text-primary font-semibold mb-2">{edu.institution}</p>
-                  <div className="flex flex-wrap gap-4 mb-3">
-                    {edu.grade && (
-                      <span className="text-sm text-primary font-semibold">{edu.grade}</span>
-                    )}
-                  </div>
+                  <p className="text-primary font-semibold mb-3">{edu.institution}</p>
                   <p className="text-muted-foreground">{edu.description}</p>
                 </div>
               </div>
